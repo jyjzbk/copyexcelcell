@@ -1,0 +1,23 @@
+{
+  "MAP_001": {
+    "source_sheet": "源数据表",
+    "source_cell": "A1",
+    "dest_sheet": "目标表",
+    "dest_cell": "B1",
+    "created_time": "2024-01-01 10:00:00"
+  },
+  "MAP_002": {
+    "source_sheet": "源数据表",
+    "source_cell": "A2",
+    "dest_sheet": "目标表",
+    "dest_cell": "B2",
+    "created_time": "2024-01-01 10:01:00"
+  },
+  "MAP_003": {
+    "source_sheet": "源数据表",
+    "source_cell": "C1",
+    "dest_sheet": "目标表",
+    "dest_cell": "D1",
+    "created_time": "2024-01-01 10:02:00"
+  }
+}
